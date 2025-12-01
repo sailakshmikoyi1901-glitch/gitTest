@@ -1,0 +1,29 @@
+package switchCase;
+
+public class HelpLine {
+	public void helplineNumber(int num) {
+		switch(num) {
+		case 100:
+			System.out.println("Police");
+		case 101:
+			System.out.println("Fire");
+		case 102:
+			System.out.println("Ambulance");
+		case 103:
+			System.out.println("Traffic Police");
+		case 104:
+			System.out.println("State level Helpline for health");
+		case 108:
+			System.out.println("Diasster Managment / medical helpline");
+		default:
+			System.out.println("There is no services on this number");
+		}
+	}
+
+	public static void main(String[] args) {
+		HelpLine obj = new HelpLine();
+		obj.helplineNumber(106);
+
+	}
+
+}
