@@ -1,6 +1,0 @@
-INDEX VERSION 1.4+C:\Users\saila\OneDrive\Desktop\JAVA practice\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
-849685658.index
-3746273876.index
-136746147.index
-4281673918.index
-1067879094.index

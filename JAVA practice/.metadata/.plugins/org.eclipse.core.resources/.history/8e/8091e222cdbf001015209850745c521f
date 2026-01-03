@@ -1,9 +1,0 @@
-package nov7_25;
-
-public class Car {
-	int carId;
-	String brand;
-	String model;
-	double rentalPricePerDay;
-	
-}
